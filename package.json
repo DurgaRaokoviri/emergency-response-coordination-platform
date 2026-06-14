@@ -1,0 +1,14 @@
+{
+  "name": "emergency-response-coordination-platform",
+  "version": "1.0.0",
+  "description": "Full-stack Emergency Response Coordination Platform",
+  "scripts": {
+    "install:all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "dev": "concurrently \"cd backend && npm run dev\" \"cd frontend && npm run dev\"",
+    "start:backend": "cd backend && npm start",
+    "start:frontend": "cd frontend && npm run dev"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.2"
+  }
+}
